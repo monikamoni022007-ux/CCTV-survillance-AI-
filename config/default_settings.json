@@ -1,0 +1,11 @@
+{
+  "confidence": 0.35,
+  "crowd_threshold": 6,
+  "loitering_seconds": 10,
+  "abandoned_seconds": 15,
+  "smtp_host": "",
+  "smtp_port": 587,
+  "sender": "",
+  "password": "",
+  "recipient": ""
+}
